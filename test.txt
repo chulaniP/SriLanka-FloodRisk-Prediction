@@ -1,1 +1,10 @@
-test
+set up flutter
+
+install and setup Git
+install and Node.js
+install Java 
+install Android studio
+install setup Vs Code
+set up flutter SDK
+set up SDK Tools
+setup Emulators
